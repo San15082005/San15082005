@@ -31,7 +31,7 @@
 <!-- ============ ABOUT ME (65% TEXT / 35% IMAGE) ============ -->
 <h2 align="center">✨ About Me</h2>
 
-<table align="center" width="100%" border="0" cellspacing="0" cellpadding="10">
+<table align="center" width="85%" border="0" cellspacing="0" cellpadding="6">
   <tr>
     <td width="65%" valign="middle">
       <p>👩‍💻 I'm <b>Shanmugalakshmi I</b>, a final-year <b>Computer Science Engineering</b> student at <b>Government College of Engineering, Tirunelveli</b> (CSE '27), based in <b>Palayankottai, Tamil Nadu</b>.</p>
