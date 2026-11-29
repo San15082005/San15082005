@@ -29,11 +29,9 @@
 </p>
 
 <!-- ============ ABOUT ME (65% TEXT / 35% IMAGE) ============ -->
-<h2 align="center">✨ About Me</h2>
-
-<table align="center" width="85%" border="0" cellspacing="0" cellpadding="6">
+<table align="center" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td width="65%" valign="middle">
+    <td valign="middle" style="padding: 10px 20px;">
       <p>👩‍💻 I'm <b>Shanmugalakshmi I</b>, a final-year <b>Computer Science Engineering</b> student at <b>Government College of Engineering, Tirunelveli</b> (CSE '27), based in <b>Palayankottai, Tamil Nadu</b>.</p>
       <p>🔭 Currently building <b>my portfolio and full-stack projects</b></p>
       <p>🌱 Currently learning <b>Spring Boot, REST APIs and SQL</b></p>
@@ -41,12 +39,11 @@
       <p>💬 Ask me about <b>Java, DSA, HTML/CSS/Bootstrap</b></p>
       <p>⚡ Fun fact: I'm a <b>Shooting Stars Foundation Fellow</b>, helping run leadership, scholarship and STEM programs</p>
     </td>
-    <td width="35%" align="center" valign="middle">
+    <td align="center" valign="middle" width="240">
       <img src="https://raw.githubusercontent.com/San15082005/San15082005/main/profile.jpg.jpeg" alt="Shanmugalakshmi" width="240" />
     </td>
   </tr>
 </table>
-
 <!-- ============ TECH STACK ============ -->
 <h2 align="center">🛠️ Tech Stack</h2>
 
