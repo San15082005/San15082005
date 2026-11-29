@@ -54,6 +54,7 @@
 </p>
 
 <!-- ============ GITHUB STATS ============ -->
+<!-- ============ GITHUB STATS ============ -->
 <h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
@@ -61,13 +62,9 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=San15082005&bg_color=0d1117&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&area_color=FF69B4&title_color=FF69B4&hide_border=true&radius=10&height=250">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=San15082005&bg_color=ffffff&color=C71585&line=FF69B4&point=EF93C4&area=true&area_color=F8BBD0&title_color=C71585&hide_border=true&radius=10&height=250">
-    <img alt="Contribution Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=San15082005&bg_color=0d1117&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&area_color=FF69B4&title_color=FF69B4&hide_border=true&radius=10&height=250" width="95%">
-  </picture>
+  <img src="https://github-readme-stats.vercel.app/api?username=San15082005&show_icons=true&hide_border=true&bg_color=0d1117&title_color=FF69B4&icon_color=EF93C4&text_color=F8BBD0&count_private=true" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=San15082005&layout=compact&hide_border=true&bg_color=0d1117&title_color=FF69B4&text_color=F8BBD0" alt="Top Languages" width="48%" />
 </p>
-
 <!-- ============ CONTRIBUTION SNAKE ============ -->
 <h2 align="center">🐍 Contribution Snake</h2>
 
