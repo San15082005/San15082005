@@ -42,7 +42,7 @@
       <p>⚡ Fun fact: I'm a <b>Shooting Stars Foundation Fellow</b>, helping run leadership, scholarship and STEM programs</p>
     </td>
     <td width="35%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/San15082005/San15082005/main/profile.jpg.jpeg" alt="Shanmugalakshmi" width="260" />
+      <img src="https://raw.githubusercontent.com/San15082005/San15082005/main/profile.jpg" alt="Shanmugalakshmi" width="240" />
     </td>
   </tr>
 </table>
