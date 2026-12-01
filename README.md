@@ -13,7 +13,7 @@
 <!-- ============ ANIMATED TYPING TEXT ============ -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=700&height=40&lines=Aspiring+Full+Stack+Developer;Java+%7C+Spring+Boot+%7C+SQL;Solving+problems+one+line+at+a+time" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=700&height=40&lines=Aspiring+Full+Stack+Developer;Java+%7C+Spring+Boot+%7C+SQL;Solving+problems" alt="Typing SVG" />
   </a>
 </p>
 
